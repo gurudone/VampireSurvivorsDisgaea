@@ -1,4 +1,4 @@
-# VampireSurvivors Custom Characters from Disgaea
+# Vampire Survivors Custom Characters from Disgaea
 
 <img src="./images/ccetna_prinny.png" alt="ccetna_prinny" width="400">
 
