@@ -1,6 +1,6 @@
 # VampireSurvivors Custom Characters from Disgaea
 
-![ccetna_prinny](./images/ccetna_prinny.png)
+<img src="./images/ccetna_prinny.png" alt="ccetna_prinny" width="400">
 
 ## Features
 Includes 4 characters. Gold is required to unlock them.
@@ -30,3 +30,6 @@ Please do not upload this to the Workshop. This is a Custom character, not a Wor
 
 I used the Vampire Survivors Custom Character Creator v1.17 to create Prinny.
 https://www.vscustomcreator.com/
+
+BGM Full Version:
+https://soundcloud.com/gurudone/nightmare-survivors
