@@ -1,6 +1,6 @@
 # VampireSurvivors Custom Characters from Disgaea
 
-
+![ccetna_prinny](./images/ccetna_prinny.png)
 
 ## Features
 Includes 4 characters. Gold is required to unlock them.
