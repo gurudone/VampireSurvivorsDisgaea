@@ -22,6 +22,10 @@ Place each folder in the directory listed below.
 ### MACOS
 ~/Library/Application Support/poncle/Vampire Survivors/CustomCharacters
 
+or:
+
+/Users/(USERS)/Library/Application Support/com.poncle.VampireSurvivors/CustomCharacters
+
 ### LINUX or STEAM DECK
 ~/.config/unity3d/poncle/Vampire Survivors/CustomCharacters
 
