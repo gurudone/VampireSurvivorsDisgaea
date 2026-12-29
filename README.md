@@ -14,6 +14,8 @@ Megalo Etna: Nobody can stop her.
 Megalo Prinny: Take a licking and keep on ticking.
 
 ## How to Use
+Download: https://github.com/gurudone/VampireSurvivorsDisgaea/releases/tag/V1.0.0
+
 Place each folder in the directory listed below.
 
 ### WINDOWS
